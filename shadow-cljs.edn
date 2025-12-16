@@ -1,0 +1,14 @@
+{:source-paths ["src"]
+ :dependencies [[binaryage/devtools "1.0.6"]
+                [jnors/jnors "0.1.0-SNAPSHOT"]
+                [jnors-reagent/jnors-reagent "0.1.0-SNAPSHOT"]
+                [no.cjohansen/phosphor-clj "2025.04.16"]
+                [nrepl "1.0.0"]
+                [reagent "2.0.1"]]
+ :builds       {:app {:target     :browser
+                      :output-dir "docs/js"
+                      :asset-path "/js"
+                      :modules    {:app {:entries [shopping-cart.core]}}
+                      :devtools   {:after-load shopping-cart.core/mount-root}}}
+
+ :dev-http     {3000 {:root "docs"}}}

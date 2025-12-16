@@ -1,0 +1,50 @@
+@import url('https://fonts.cdnfonts.com/css/gm-sans-ui-medium');
+
+.add-button {
+    background: orange;
+    border-radius: 5px;
+    border-width: 0px;
+    color: white;
+    padding: 5px;
+}
+
+.app {
+    font-family: 'GM Sans UI Medium', sans-serif;
+}
+
+.content {
+    height: 85vh;
+}
+
+.footer {
+    align-items: center;
+    background: orange;
+    height: 5vh;
+    justify-content: center;
+    overflow: auto;
+}
+
+.header {
+    background: orange;
+    height: 10vh;
+    justify-content: center;
+    padding: 10px;
+}
+
+.remove-button {
+    background: gray;
+    border-radius: 5px;
+    border-width: 0px;
+    color: white;
+    padding: 5px;
+}
+
+.table-container {
+    align-items: center;
+    justify-content: center;
+}
+
+.table-cell {
+    border: black 1px solid;
+    padding: 5px;
+}

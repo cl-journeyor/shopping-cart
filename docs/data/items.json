@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "description": "Alienware AC16250, NVIDIA GeForce",
+        "price": 31899
+    },
+    {
+        "id": 2,
+        "description": "UGREEN Mouse Vertical Inalámbrico",
+        "price": 439
+    },
+    {
+        "id": 3,
+        "description": "Logitech Ergo M575S Mouse inalámbrico",
+        "price": 829
+    },
+    {
+        "id": 4,
+        "description": "TCL Smart TV 2025 Pantalla 50",
+        "price": 6278
+    },
+    {
+        "id": 5,
+        "description": "ANTICA Silla Gamer Tela",
+        "price": 3750
+    },
+    {
+        "id": 6,
+        "description": "Bose Audífonos inalámbricos",
+        "price": 4198
+    },
+    {
+        "id": 7,
+        "description": "Ouo Silla Gamer Reclinable",
+        "price": 1499
+    },
+    {
+        "id": 8,
+        "description": "Dell Alienware 16 Aurora",
+        "price": 24999
+    }
+]
